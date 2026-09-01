@@ -78,6 +78,9 @@
     @media (min-width:651px){
       #henry-portfolio .work{min-height:clamp(720px,calc(489.6px + 16vw),810px)}
     }
+    @media (min-width:1500px){
+      #henry-portfolio .work:nth-of-type(2) .work-description{max-width:500px;font-size:12px;line-height:1.5}
+    }
     @media(max-width:359px){#henry-portfolio h1{font-size:17.5vw}.hero-actions a{flex-basis:100%}.work-copy h3{font-size:13vw}.contact-info{font-size:9px}.contact-photo{width:86%}.contact-bottom h2{font-size:9vw}}
     /* Keep the polaroid tilted after reveal animations, including on touch screens. */
     #henry-portfolio .contact-photo{transform-origin:center;transform:perspective(900px) rotate(-2deg) rotateX(var(--tilt-x,0deg)) rotateY(var(--tilt-y,0deg))!important}
