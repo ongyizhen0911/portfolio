@@ -66,12 +66,13 @@
       #henry-portfolio .lightbox{padding:max(14px,env(safe-area-inset-top)) 14px max(14px,env(safe-area-inset-bottom))}.lightbox-inner{width:100%}.lightbox img{max-height:72svh}.lightbox-bar{gap:8px}.lightbox-caption{max-width:62%;font-size:8px}
     }
     @media(orientation:landscape) and (max-height:650px) and (max-width:950px){
-      #henry-portfolio .work{min-height:0}
+      #henry-portfolio .work{height:600px;min-height:600px;scroll-margin-top:0}
       #henry-portfolio .work:nth-of-type(1) .work-number,#henry-portfolio .work:nth-of-type(3) .work-number{position:static}
       #henry-portfolio .work-copy h3{height:112px;margin-top:24px;font-size:clamp(35px,5.2vw,46px);line-height:.8}
       #henry-portfolio .work-description{height:118px;margin:16px 0 0;font-size:clamp(10.5px,1.45vw,12px);line-height:1.52}
       #henry-portfolio .house-stills,#henry-portfolio .cosy-stills,#henry-portfolio .gangster-stills,#henry-portfolio .gakk-stills{position:static;left:auto;right:auto;width:100%;margin:18px 0 0}
       #henry-portfolio .work-copy .meta{margin-top:24px}
+      #henry-portfolio.reveal-ready .work-player.reveal-item,#henry-portfolio.reveal-ready .work-copy.reveal-item{transform:none;transition-property:opacity}
     }
     @media(max-width:359px){#henry-portfolio h1{font-size:17.5vw}.hero-actions a{flex-basis:100%}.work-copy h3{font-size:13vw}.contact-info{font-size:9px}.contact-photo{width:86%}.contact-bottom h2{font-size:9vw}}
     /* Keep the polaroid tilted after reveal animations, including on touch screens. */
