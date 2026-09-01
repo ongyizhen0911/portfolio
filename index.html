@@ -74,6 +74,11 @@
       #henry-portfolio .work-copy .meta{margin-top:24px}
       #henry-portfolio.reveal-ready .work-player.reveal-item,#henry-portfolio.reveal-ready .work-copy.reveal-item{transform:none;transition-property:opacity}
     }
+    /* The documentary title and synopsis are intentionally longer. At narrower desktop widths, let its stills follow the copy instead of overlapping it. */
+    @media (min-width:651px) and (max-width:1200px){
+      #henry-portfolio .work:nth-of-type(2){min-height:780px}
+      #henry-portfolio .work:nth-of-type(2) .gangster-stills{position:static;left:auto;right:auto;width:100%;margin:28px 0 0}
+    }
     @media(max-width:359px){#henry-portfolio h1{font-size:17.5vw}.hero-actions a{flex-basis:100%}.work-copy h3{font-size:13vw}.contact-info{font-size:9px}.contact-photo{width:86%}.contact-bottom h2{font-size:9vw}}
     /* Keep the polaroid tilted after reveal animations, including on touch screens. */
     #henry-portfolio .contact-photo{transform-origin:center;transform:perspective(900px) rotate(-2deg) rotateX(var(--tilt-x,0deg)) rotateY(var(--tilt-y,0deg))!important}
