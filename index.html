@@ -67,7 +67,10 @@
     }
     @media(orientation:landscape) and (max-height:650px) and (max-width:950px){
       #henry-portfolio .work{min-height:0}
-      #henry-portfolio .house-stills,#henry-portfolio .cosy-stills,#henry-portfolio .gangster-stills,#henry-portfolio .gakk-stills{position:static;left:auto;right:auto;width:100%;margin:24px 0 0}
+      #henry-portfolio .work:nth-of-type(1) .work-number,#henry-portfolio .work:nth-of-type(3) .work-number{position:static}
+      #henry-portfolio .work-copy h3{height:112px;margin-top:24px;font-size:clamp(35px,5.2vw,46px);line-height:.8}
+      #henry-portfolio .work-description{height:118px;margin:16px 0 0;font-size:clamp(10.5px,1.45vw,12px);line-height:1.52}
+      #henry-portfolio .house-stills,#henry-portfolio .cosy-stills,#henry-portfolio .gangster-stills,#henry-portfolio .gakk-stills{position:static;left:auto;right:auto;width:100%;margin:18px 0 0}
       #henry-portfolio .work-copy .meta{margin-top:24px}
     }
     @media(max-width:359px){#henry-portfolio h1{font-size:17.5vw}.hero-actions a{flex-basis:100%}.work-copy h3{font-size:13vw}.contact-info{font-size:9px}.contact-photo{width:86%}.contact-bottom h2{font-size:9vw}}
