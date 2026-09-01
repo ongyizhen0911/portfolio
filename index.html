@@ -74,11 +74,10 @@
       #henry-portfolio .work-copy .meta{margin-top:24px}
       #henry-portfolio.reveal-ready .work-player.reveal-item,#henry-portfolio.reveal-ready .work-copy.reveal-item{transform:none;transition-property:opacity}
     }
-    /* Use content-aware rows on desktop: fixed offsets break when Windows scaling, browser zoom or a different font renderer changes the copy height. */
-    @media (min-width:951px), (min-width:651px) and (min-height:651px){
-      #henry-portfolio .work-copy h3{min-height:213px}
-      #henry-portfolio .work-description{min-height:130px}
-      #henry-portfolio .house-stills,#henry-portfolio .cosy-stills,#henry-portfolio .gangster-stills,#henry-portfolio .gakk-stills{position:static;left:auto;right:auto;width:100%;margin:28px 0 0}
+    /* Preserve the original desktop rhythm at 1440px, while wider desktop windows gain only the room their wider stills require. */
+    @media (min-width:651px){
+      #henry-portfolio .work{min-height:clamp(720px,calc(489.6px + 16vw),810px)}
+      #henry-portfolio .gangster-stills{top:clamp(430px,calc(286px + 10vw),460px)}
     }
     @media(max-width:359px){#henry-portfolio h1{font-size:17.5vw}.hero-actions a{flex-basis:100%}.work-copy h3{font-size:13vw}.contact-info{font-size:9px}.contact-photo{width:86%}.contact-bottom h2{font-size:9vw}}
     /* Keep the polaroid tilted after reveal animations, including on touch screens. */
